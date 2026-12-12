@@ -1165,5 +1165,71 @@ const LAYOUTS_DATA = [
       "pinky_scissor": 0.4566,
       "alternation": 18.205
     }
+  },
+  {
+    "name": "Gust",
+    "year": "2025",
+    "url": "https://o2.oxey.dev/layouts/Gust",
+    "thumb": false,
+    "thumb_side": "",
+    "short": false,
+    "metrics": {
+      "sfb": 0.7417,
+      "sfs": 2.8722,
+      "lsb": 1.4179,
+      "scissor": 0.456,
+      "rolls": 44.1357,
+      "roll_in": 25.6095,
+      "roll_out": 18.5263,
+      "redir": 2.8739,
+      "pinky_off": 1.607,
+      "pinky_usage": 20.0612,
+      "pinky_scissor": 0.6001,
+      "alternation": 18.3637
+    }
+  },
+  {
+    "name": "Finch",
+    "year": "2026",
+    "url": "https://reeve.garden/keyboards/keyboard/akl/2026/09/20/finch.html",
+    "thumb": true,
+    "thumb_side": "",
+    "short": true,
+    "metrics": {
+      "sfb": 0.562,
+      "sfs": 2.6417,
+      "lsb": 1.4127,
+      "scissor": 0.4558,
+      "rolls": 50.5776,
+      "roll_in": 29.3514,
+      "roll_out": 21.2263,
+      "redir": 5.6079,
+      "pinky_off": 1.2195,
+      "pinky_usage": 7.4377,
+      "pinky_scissor": 0.1975,
+      "alternation": 12.5927
+    }
+  },
+  {
+    "name": "Eclipse",
+    "year": "2026",
+    "url": "https://github.com/duodeath/Eclipse",
+    "thumb": false,
+    "thumb_side": "",
+    "short": false,
+    "metrics": {
+      "sfb": 0.5166,
+      "sfs": 2.996,
+      "lsb": 2.4387,
+      "scissor": 0.4684,
+      "rolls": 45.1904,
+      "roll_in": 24.1412,
+      "roll_out": 21.0492,
+      "redir": 3.3147,
+      "pinky_off": 3.0211,
+      "pinky_usage": 17.659,
+      "pinky_scissor": 0.4034,
+      "alternation": 18.0861
+    }
   }
 ];
